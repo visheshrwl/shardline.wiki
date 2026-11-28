@@ -1,0 +1,1 @@
+shardline is pre-alpha. When this wiki and the [repository](https://github.com/visheshrwl/shardline) disagree, the repository is right. Found a mistake? Edit the page, or say so in [Discussions](https://github.com/visheshrwl/shardline/discussions).
